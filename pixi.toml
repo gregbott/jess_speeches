@@ -1,0 +1,19 @@
+[workspace]
+authors = ["gregbott <gregbott@gmail.com>"]
+channels = ["conda-forge"]
+name = "jess_speeches"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+scrape = "python scrape_speeches.py"
+analyze = "python analyze_speeches.py"
+
+[dependencies]
+python = ">=3.11"
+requests = "*"
+yake = "*"
+polars = "*"
+plotly = "*"
+pyarrow = "*"
+pandas = "*"
